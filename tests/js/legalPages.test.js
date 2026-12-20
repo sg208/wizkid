@@ -7,7 +7,7 @@ import TermsPage from "../../resources/js/pages/terms.vue";
 import { getPageTitle } from "../../resources/js/pageTitles";
 
 const mountOptions = { global: { stubs: { RouterLink: RouterLinkStub } } };
-const REPO_URL = "https://github.com/sg208/sg-laravel-vue-vite";
+const REPO_URL = "https://github.com/sg208/wizkid";
 
 describe("Footer", () => {
     it("links the three info pages and one GitHub icon link", () => {

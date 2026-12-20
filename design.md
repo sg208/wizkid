@@ -16,7 +16,7 @@
 | roles | `resources/js/roles.js` | `countRoles` (boss → developer → designer → intern, unknown last) · `getRoleTone` (role tint classes) |
 | placeholders | `pages/{add,update,delete,login,[...all]}.vue` | `ListHeader` + `components/PlaceholderNotice.vue` |
 | legal pages | `resources/js/pages/{accessibility,privacy,terms}.vue` | wrap `components/LegalPage.vue` (h1 + "Last updated") |
-| footer | `resources/js/components/Footer.vue` | wordmark close + nav "Site information": Accessibility · Privacy · Terms + GitHub icon link (`aria-label` "Source code on GitHub") `https://github.com/sg208/sg-laravel-vue-vite` |
+| footer | `resources/js/components/Footer.vue` | wordmark close + nav "Site information": Accessibility · Privacy · Terms + GitHub icon link (`aria-label` "Source code on GitHub") `https://github.com/sg208/wizkid` |
 
 ## Visual design
 
@@ -61,7 +61,7 @@ Direction: taste-skill app style "Editorial greeting" (seed 62489967, `.taste-sk
 ## Hosting
 
 - Live demo = static Vue front end only; no PHP. Laravel runs only locally (`php artisan serve`), serves `/` only, and has no wizkid API — local data comes from JSON Server.
-- LIVE: https://sg-laravel-vue-vite.engg.app — Cloudflare Worker with static assets (`wrangler.jsonc`).
+- LIVE: https://wizkid.engg.app — Cloudflare Worker with static assets (`wrangler.jsonc`).
 - `wrangler.jsonc` — `assets.directory=dist` · `html_handling=auto-trailing-slash` · `not_found_handling=404-page` · custom domain route · `workers_dev=false` · `preview_urls=false`.
 - STATUS CODES: real routes 200 (`/add` serves `add.html`; `/add/` and `/add.html` 307 → `/add`); any other URL → `dist/404.html` with HTTP 404, which boots the SPA on `[...all].vue` ("Page not found"). Quirk: `/404` itself returns 200 (Cloudflare serves `404.html` as an asset).
 - `dist/_headers` (from `resources/static/_headers`): nosniff, referrer, frame; `/assets/*` immutable.

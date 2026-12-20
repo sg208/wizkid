@@ -60,7 +60,7 @@ describe("App layout", () => {
                 wrapper.find('footer nav[aria-label="Site information"]').exists(),
             ).toBe(true);
             expect(
-                wrapper.find('a[href="https://github.com/sg208/sg-laravel-vue-vite"]').exists(),
+                wrapper.find('a[href="https://github.com/sg208/wizkid"]').exists(),
             ).toBe(true);
             wrapper.unmount();
         },

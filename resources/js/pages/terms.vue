@@ -15,10 +15,10 @@
         <h2>The code</h2>
         <p>
             The source code is on
-            <a href="https://github.com/sg208/sg-laravel-vue-vite">GitHub</a>
+            <a href="https://github.com/sg208/wizkid">GitHub</a>
             under the
             <a
-                href="https://github.com/sg208/sg-laravel-vue-vite/blob/main/LICENSE"
+                href="https://github.com/sg208/wizkid/blob/main/LICENSE"
                 >MIT License</a
             >. You can use, copy and change it under that license.
         </p>
@@ -38,7 +38,7 @@
 
         <h2>Questions</h2>
         <p>
-            <a href="https://github.com/sg208/sg-laravel-vue-vite/issues"
+            <a href="https://github.com/sg208/wizkid/issues"
                 >Open an issue on GitHub</a
             >.
         </p>

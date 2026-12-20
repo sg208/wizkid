@@ -45,7 +45,7 @@
         <p>
             There is no contact email for this project. If you have a question
             about privacy,
-            <a href="https://github.com/sg208/sg-laravel-vue-vite/issues"
+            <a href="https://github.com/sg208/wizkid/issues"
                 >open an issue on GitHub</a
             >.
         </p>

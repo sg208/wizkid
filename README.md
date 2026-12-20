@@ -2,7 +2,7 @@
 
 A small Laravel and Vue 3 demo for keeping a list of wizkids. Right now it lists them; adding, updating, deleting and logging in are placeholder pages.
 
-Live demo: https://sg-laravel-vue-vite.engg.app
+Live demo: https://wizkid.engg.app
 
 The live demo is only the Vue front end, built as static files. There is no Laravel or PHP behind it: the wizkid list is a JSON file copied into the build. Laravel only runs on your own machine, and even there it does not serve the wizkid data. Its one route (`routes/web.php`) returns the page that loads the Vue app, and the list comes from JSON Server on port 8080.
 

@@ -43,7 +43,7 @@
 </template>
 
 <script setup>
-const REPO_URL = "https://github.com/sg208/sg-laravel-vue-vite";
+const REPO_URL = "https://github.com/sg208/wizkid";
 
 const pageLinks = [
     { to: "/accessibility", label: "Accessibility" },

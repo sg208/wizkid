@@ -84,7 +84,7 @@
         <h2>Report a problem</h2>
         <p>
             If something gets in your way, please
-            <a href="https://github.com/sg208/sg-laravel-vue-vite/issues"
+            <a href="https://github.com/sg208/wizkid/issues"
                 >open an issue on GitHub</a
             >. Say which page you were on, what you were trying to do, and which
             browser or assistive technology you use.
